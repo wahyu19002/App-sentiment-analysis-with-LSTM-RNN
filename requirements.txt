@@ -1,0 +1,7 @@
+seaborn==0.13.2
+requests==2.32.4
+pandas==2.2.2
+tensorflow==2.19.0
+matplotlib==3.10.0
+nltk==3.9.1
+numpy==2.0.2
